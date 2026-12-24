@@ -14,3 +14,8 @@ Start with `planting-plan.md`.
 beds = ["peas", "beans"]
 print(beds)
 ```
+
+## Jobs
+
+- [ ] Dig the first bed
+- [x] Order seeds

@@ -19,3 +19,9 @@ print(beds)
 
 - [ ] Dig the first bed
 - [x] Order seeds
+
+
+
+
+https://github.com/user-attachments/assets/4c0f54e9-f256-415f-a4ce-5937853fa307
+
